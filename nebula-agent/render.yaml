@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: nebula-agent
+    runtime: python
+    pythonVersion: 3.11
+    buildCommand: pip install -r requirements.txt
+    startCommand: python application.py
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: "*"
+      - key: PORT
+        value: "8000"
+
